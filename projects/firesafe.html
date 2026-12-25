@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FireSafe R2 | Ahmed Ammar Azhar</title>
+<meta name="claude:search" content="FireSafe R2 by Ahmed Ammar Azhar: a low-cost mobile fire-suppression robot prototype, with bench test results, costs and CAD model.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="FireSafe R2 by Ahmed Ammar Azhar: a low-cost mobile fire-suppression robot prototype, with bench test results, costs and CAD model.">
+<meta name="theme-color" content="#16224f">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Ahmed Ammar Azhar</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Main"><ul class="nav" id="nav">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#engineering">Engineering</a></li>
+      <li><a href="../index.html#research">Research</a></li>
+      <li><a href="../index.html#leadership">Leadership</a></li>
+      <li><a href="../index.html#activities">Activities</a></li>
+      <li><a href="../index.html#honours">Honours</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main">
+<div class="p-head"><div class="wrap">
+<a class="back" href="../index.html#engineering">Back to Engineering</a>
+<h1>FireSafe R2</h1>
+<p class="lead">A low-cost mobile fire-suppression robot, designed as a supplementary safety measure for existing buildings in Pakistan.</p>
+</div></div>
+<div class="ajrak thin" aria-hidden="true"></div>
+<div class="p-body" style="padding-top:clamp(36px,5vw,60px)"><div class="wrap">
+<dl class="facts"><div><dt>What I did</dt><dd>Set the requirements, sized and modelled the design, built the prototype and ran the bench tests</dd></div><div><dt>Tools</dt><dd>Arduino, flame sensors, pump and nozzle, Fusion 360, engineering calculations</dd></div><div><dt>Status</dt><dd>Prototype built and bench-tested on small flames. Not validated in a real building or on a full-size fire.</dd></div></dl>
+<h2>The prototype</h2>
+<figure>
+<a class="zoom" href="../media/firesafe/firesafe-prototype.webp"><img style="width:100%" src="../media/firesafe/firesafe-prototype.webp" srcset="../media/firesafe/firesafe-prototype-small.webp 760w, ../media/firesafe/firesafe-prototype.webp 1179w" sizes="(max-width:1200px) 92vw, 1160px" width="1179" height="658" alt="The FireSafe R2 prototype on a workbench: four wheels, red tank, front mast with three blue sensor boards and a nozzle on top." loading="lazy"></a>
+<figcaption>The FireSafe R2 prototype on my workbench. Photo digitally enhanced.</figcaption>
+</figure>
+<!-- ADD PROTOTYPE PHOTOS OR A TEST VIDEO HERE: copy a <figure> block from the README -->
+<h2>What I measured</h2>
+<div class="nums" style="margin-top:22px"><div><b>28 of 30</b>small-flame trials successfully put out</div><div><b>1.6 metres</b>water throw</div><div><b>3.6 L/min</b>pump flow, against a design target of 4 L/min</div></div>
+<p>The two failed trials were spray problems: one fell short and one missed to the side. The robot had detected the flame both times.</p>
+<h2>What it costs</h2>
+<p>I estimate the prototype’s parts at about PKR 84,000. In my research, a commercial remote firefighting robot is listed at US$27,895, or about PKR 7.7 million.</p>
+<p>That compares price, not performance. The commercial machine is far more capable and built for a different job.</p>
+<h2>The CAD model</h2>
+<figure>
+<video controls muted playsinline preload="none" width="1200" height="736" poster="../media/firesafe/firesafe-cad-orbit-poster.webp" aria-label="CAD model of the FireSafe robot turning on screen, shown from all sides"><source src="../media/firesafe/firesafe-cad-orbit.mp4" type="video/mp4"><a href="../media/firesafe/firesafe-cad-orbit.mp4">Download the video</a></video>
+<figcaption>The simplified model in Fusion 360, shown at double speed. No sound.</figcaption>
+</figure>
+<h2>How it’s laid out</h2>
+<ul>
+<li><strong>Water:</strong> a 5-litre tank at the back, with a small pump in front of it.</li>
+<li><strong>Sensing:</strong> a mast with three flame sensors and a thermal array, so two kinds of sensor must agree before it acts.</li>
+<li><strong>Aiming:</strong> a pan-and-tilt nozzle at the top of the mast.</li>
+<li><strong>Movement:</strong> four driven wheels and distance sensors around the body.</li>
+<li><strong>Safety:</strong> an emergency stop, and cut-offs that don’t depend on the main software.</li>
+</ul>
+<h2>Where it came from</h2>
+<p>FireSafe began as an Arduino robot with flame sensors, a pump and a nozzle. The newer design had to answer harder questions. How much water does a real room need? How fast must a robot arrive? When is it the wrong answer?</p>
+<p>I worked through those in <a href="fire-safety-research.html">my research</a>.</p>
+<div class="status"><h3 style="margin-bottom:8px">Where it still falls short</h3><p>FireSafe hasn’t been validated in real buildings or on design-scale fires, and it isn’t certified equipment. It’s meant to add to alarms, sprinklers and evacuation plans, never replace them. Using water near live electrical equipment is still an open problem in the design.</p></div>
+</div></div>
+</main>
+<footer><div class="wrap">Ahmed Ammar Azhar, Islamabad, Pakistan. The borders on this site are based on Ajrak, the block-printed shawl of Sindh.</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

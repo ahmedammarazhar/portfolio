@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Four-servo robotic arm | Ahmed Ammar Azhar</title>
+<meta name="claude:search" content="A four-servo robotic arm by Ahmed Ammar Azhar, modelled in Fusion 360 and controlled with an Arduino and potentiometers.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A four-servo robotic arm by Ahmed Ammar Azhar, modelled in Fusion 360 and controlled with an Arduino and potentiometers.">
+<meta name="theme-color" content="#16224f">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Ahmed Ammar Azhar</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Main"><ul class="nav" id="nav">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#engineering">Engineering</a></li>
+      <li><a href="../index.html#research">Research</a></li>
+      <li><a href="../index.html#leadership">Leadership</a></li>
+      <li><a href="../index.html#activities">Activities</a></li>
+      <li><a href="../index.html#honours">Honours</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main">
+<div class="p-head"><div class="wrap">
+<a class="back" href="../index.html#engineering">Back to Engineering</a>
+<h1>Four-servo robotic arm</h1>
+<p class="lead">A desktop arm I modelled, built and wired to move under potentiometer control.</p>
+</div></div>
+<div class="ajrak thin" aria-hidden="true"></div>
+<div class="p-body" style="padding-top:clamp(36px,5vw,60px)"><div class="wrap">
+<dl class="facts"><div><dt>What I did</dt><dd>Designed the arm, modelled it in Fusion 360, assembled it and connected the controls</dd></div><div><dt>Tools</dt><dd>Fusion 360, 3D-printed parts, Arduino, MG90S micro servos, potentiometers</dd></div><div><dt>Status</dt><dd>Built. I’ve explored recording and replaying movements. AI-assisted pick-and-place is planned, not finished.</dd></div></dl>
+<h2>From CAD to a standing arm</h2>
+<figure>
+<a class="zoom" href="../media/robotic-arm/arm-printed-parts.webp"><img style="width:100%" src="../media/robotic-arm/arm-printed-parts.webp" srcset="../media/robotic-arm/arm-printed-parts-small.webp 700w, ../media/robotic-arm/arm-printed-parts.webp 1400w" sizes="(max-width:1200px) 92vw, 1160px" width="1400" height="788" alt="Loose grey and black 3D-printed parts laid out on a blue mat beside a small servo." loading="lazy"></a>
+<figcaption>The parts before assembly: the round base, its legs, the arm links, the gripper pieces and one of the MG90S servos.</figcaption>
+</figure>
+<div class="shots c2" style="margin-top:clamp(24px,3vw,36px)">
+<figure>
+<video controls muted playsinline preload="none" width="1080" height="608" poster="../media/robotic-arm/arm-cad-poster.webp" aria-label="Four-second sped-up clip of an arm part being modelled on a laptop"><source src="../media/robotic-arm/arm-cad.mp4" type="video/mp4"><a href="../media/robotic-arm/arm-cad.mp4">Download the video</a></video>
+<figcaption>Modelling one of the arm’s black parts in Fusion 360, sped up. No sound.</figcaption>
+</figure>
+<figure>
+<video controls muted playsinline preload="none" width="1280" height="720" poster="../media/robotic-arm/arm-base-assembly-poster.webp" aria-label="Eight-second sped-up clip of Ahmed’s hands fitting the lower arm onto its round base"><source src="../media/robotic-arm/arm-base-assembly.mp4" type="video/mp4"><a href="../media/robotic-arm/arm-base-assembly.mp4">Download the video</a></video>
+<figcaption>Fitting the lower arm onto its rotating base, sped up. No sound.</figcaption>
+</figure>
+</div>
+<div class="two" style="align-items:center;margin-top:clamp(40px,6vw,68px)">
+<figure>
+<a class="zoom" href="../media/robotic-arm/arm-assembled.webp"><img src="../media/robotic-arm/arm-assembled.webp" srcset="../media/robotic-arm/arm-assembled-small.webp 700w, ../media/robotic-arm/arm-assembled.webp 1400w" sizes="(max-width:760px) 92vw, 46vw" width="1400" height="1568" alt="The assembled arm standing on its five-legged base, with the gripper raised." loading="lazy"></a>
+<figcaption>The assembled arm. The servo under the gripper opens and closes it.</figcaption>
+</figure>
+<div><h2 style="margin-top:0">How it works</h2>
+<p>Turning a potentiometer changes the voltage the Arduino reads. The Arduino turns that reading into an angle and sends it to the matching servo, so the joint follows my hand.</p>
+<p>That also makes recording possible in principle: store the angles as the arm moves, then send the same ones back in order.</p>
+<h2>What’s next</h2>
+<p>I want to add AI-assisted pick-and-place, so the arm can find an object and pick it up without me steering each joint.</p></div>
+</div>
+</div></div>
+</main>
+<footer><div class="wrap">Ahmed Ammar Azhar, Islamabad, Pakistan. The borders on this site are based on Ajrak, the block-printed shawl of Sindh.</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
